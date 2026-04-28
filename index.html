@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: beige;
+        }
+
+        header {
+            display: flex;
+            gap: 40px;
+        }
+
+        button {
+            background-color: white;
+            border: none;
+            font-weight: bold;
+        }
+
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            width: 1200px;
+            height: 100px;
+            gap: 10px;
+            /* background-color: aquamarine; */
+            margin-left: 100px;
+        }
+
+        .box {
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        .box1 {
+            background-color: black;
+            color: white;
+        }
+
+        .container2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+            /* background-color: aqua; */
+            width: 1400px;
+            height: 600px;
+            gap: 15px;
+            margin-top: 20px;
+            margin-left: 100px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        .card1 {
+            grid-column: 1/2;
+            grid-row: 1/2;
+        }
+
+        .card2 {
+            grid-column: 2/3;
+            grid-row: 1/3;
+        }
+
+        .card3 {
+            grid-column: 1/2;
+            grid-row: 2/5;
+        }
+
+        .card4 {
+            grid-row: 3/5;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .person {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid gray;
+            gap: 10px;
+        }
+
+        .ava {
+            display: flex;
+            gap: 10px;
+        }
+
+        .ava img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+
+        }
+
+        .ltlbox {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            border-left: 4px solid green;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="nav-link">
+                <button>Finance</button>
+                <div class="link-dropdown hidden">
+                    <p>Overview</p>
+                    <p>Transactions</p>
+                    <p>Budgets</p>
+                    <p>Pots</p>
+                    <p>Pecurring Bills</p>
+                </div>
+            </ul>
+        </nav>
+        <h2>Overview</h2>
+    </header>
+    <div class="container">
+        <div class="box box1">
+            <span>Current Balance</span>
+            <h1>$4,836.00</h1>
+        </div>
+        <div class="box box2">
+            <span>Current Balance</span>
+            <h1>$4,836.00</h1>
+        </div>
+        <div class="box box3">
+            <span>Current Balance</span>
+            <h1>$4,836.00</h1>
+        </div>
+    </div>
+
+    <div class="container2">
+        <div class="card card1">
+            <p>Pots</p>
+            <div class="total">
+                <span>Total Saved</span>
+                <h1>$850</h1>
+            </div>
+        </div>
+        <div class="card card2">
+            <div class="top">
+                <p>Budgets</p>
+                <span>See details</span>
+            </div>
+            <div class="row" style="display: flex; gap: 10px;">
+                <img style="width: 200px;" src="circle.png">
+                <div class="smt" style="display: flex; flex-direction: column; border-left: 4px solid green;">
+                    <span>Total Saved</span>
+                    <h4>$850</h4>
+                </div>
+            </div>
+        </div>
+        <div class="card card3">
+            <div class="top">
+                <h3>Transactions</h3>
+                <span>View All</span>
+            </div>
+            <div class="person">
+                <div class="ava">
+                    <img src="winmeta.jpg">
+                    <p>Emma Richardson</p>
+                </div>
+                <h5>$75.50</h5>
+            </div>
+            <div class="person">
+                <div class="ava">
+                    <img src="winmeta.jpg">
+                    <p>Emma Richardson</p>
+                </div>
+                <h5>$75.50</h5>
+            </div>
+            <div class="person">
+                <div class="ava">
+                    <img src="winmeta.jpg">
+                    <p>Emma Richardson</p>
+                </div>
+                <h5>$75.50</h5>
+            </div>
+            <div class="person">
+                <div class="ava">
+                    <img src="winmeta.jpg">
+                    <p>Emma Richardson</p>
+                </div>
+                <h5>$75.50</h5>
+            </div>
+            <div class="person">
+                <div class="ava">
+                    <img src="winmeta.jpg">
+                    <p>Emma Richardson</p>
+                </div>
+                <h5>$75.50</h5>
+            </div>
+        </div>
+        <div class="card card4">
+            <div class="top">
+                <h3>Recurring Bills</h3>
+                <span>See Details</span>
+            </div>
+            <div class="ltlbox">
+                <span>Paid Bills</span>
+                <h5>$190.00</h5>
+            </div>
+            <div class="ltlbox">
+                <span>Paid Bills</span>
+                <h5>$190.00</h5>
+            </div>
+            <div class="ltlbox">
+                <span>Paid Bills</span>
+                <h5>$190.00</h5>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script>
+        const navLinks = document.querySelectorAll(".nav-link");
+        navLinks.forEach((currentLink) => {
+            const btn = currentLink.querySelector("button");
+            btn.addEventListener("click", function () {
+                currentLink
+                    .querySelector(".link-dropdown")
+                    .classList.toggle("hidden");
+            });
+        });
+    </script>
+</body>
+
+
+</html>
